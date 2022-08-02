@@ -10,7 +10,7 @@ You can find and play VeinMiner on the following versions:
 
 # Topics
 This wiki will cover the following topics
-* [Client-Server Mod Protocol]()
+* [Client-Server Mod Protocol](https://github.com/2008Choco/VeinMiner/wiki/Client-Server-Mod-Protocol)
 
 # Support
 Support for VeinMiner can be offered either (a) as a [GitHub issue](https://github.com/2008Choco/VeinMiner/issues), (b) on the [SpigotMC discussion thread](https://www.spigotmc.org/threads/veinminer.91093), or (c) on [my support Discord](https://choco.wtf/discord). Legacy versions will receive little to no support, though the latest version will always be supported. Response times will vary. This is a free, open source resource, so it is strongly encouraged that a [pull request](https://github.com/2008Choco/VeinMiner/pulls) be made if a feature change is desired.
