@@ -275,7 +275,7 @@ Sets the selected pattern on the client. Sent in response to a server-bound Sele
 - **Channel:** `veinminer:activation`
 - **Version:** `1`
 
-The modern VeinMiner client mod (2.0.0+) will still sent legacy protocol messages to the server in order to support clients joining servers that still have legacy versions of VeinMiner installed. In the future, this legacy support will be removed. The target for legacy removal will be once modern versions surpass 50% of VeinMiner's market share (according to [bStats metrics](https://bstats.org/plugin/bukkit/VeinMiner/1938#pluginVersion)).
+The legacy protocol is supported **ONLY** by VeinMiner 1.x and 2.0.0. **VeinMiner 2.1.0 DOES NOT SUPPORT THIS PROTOCOL**. This protocol should be avoided at all costs.
 
 ## Serverbound
 
