@@ -2,11 +2,12 @@
 VeinMiner started as Bukkit/Spigot Minecraft plugin released on [SpigotMC](https://www.spigotmc.org/resources/veinminer.12038/) which was based on the MinecraftForge mod with an equivalent name, [VeinMiner](https://www.curseforge.com/minecraft/mc-mods/veinminer). The plugin allows players to mine blocks of the same (or similar) type in quick succession. Since its initial release, the plugin as expanded from Bukkit to a multi-platform plugin with a [companion mod](https://www.curseforge.com/minecraft/mc-mods/veinminer-companion) developed on the [Fabric modding platform](https://fabricmc.net).
 
 You can find and play VeinMiner on the following versions:
-- **Minecraft 1.17.x - Latest**:
-    * Bukkit/Spigot/Paper: https://www.spigotmc.org/resources/veinminer.12038/
+- **1.21.3 - Latest**:
+    * Bukkit/Spigot/Paper/Folia: https://www.spigotmc.org/resources/veinminer.12038/
     * Fabric: https://www.curseforge.com/minecraft/mc-mods/veinminer-companion
-- **Minecraft 1.13.x - Latest**: https://www.spigotmc.org/resources/veinminer.12038/update?update=454958 (_Legacy support_)
-- **Minecraft 1.12.x and below**: https://www.spigotmc.org/resources/veinminer.12038/update?update=163713 (**NOT SUPPORTED**)
+- **Minecraft 1.17.x - 1.21.2**: https://www.spigotmc.org/resources/veinminer.12038/update?update=621630 (**NOT SUPPORTED**)
+- **Minecraft 1.13.x - 1.16.x**: https://www.spigotmc.org/resources/veinminer.12038/update?update=454958 (**NOT SUPPORTED**)
+- **Minecraft 1.8.x - 1.12.x**: https://www.spigotmc.org/resources/veinminer.12038/update?update=163713 (**NOT SUPPORTED**)
 
 # Topics
 This wiki will cover the following topics
