@@ -1,9 +1,9 @@
-VeinMiner takes advantage of Minecraft's [custom payload packet](https://wiki.vg/Protocol#Plugin_Message_.28clientbound.29) to send messages to and from the client to interact with an optional cient sided mod. To do this, VeinMiner makes use of a specific sequence of bytes to identify specific messages and the data they contain. The following outlines the communications between client and server for VeinMiner's payloads.
+VeinMiner takes advantage of Minecraft's [custom payload packet](https://minecraft.wiki/w/Java_Edition_protocol/Packets#Plugin_Message_(clientbound)) to send messages to and from the client to interact with an optional cient sided mod. To do this, VeinMiner makes use of a specific sequence of bytes to identify specific messages and the data they contain. The following outlines the communications between client and server for VeinMiner's payloads.
 
-VeinMiner does take advantage of types similar to that of Minecraft's default protocol which you may read about [here](https://wiki.vg/Protocol#Data_types).
+VeinMiner does take advantage of types similar to that of Minecraft's default protocol which you may read about [here](https://minecraft.wiki/w/Java_Edition_protocol/Packets#Data_types).
 
 # Message Format
-Every message is prefixed with a series of bytes representing a [VarInt](https://wiki.vg/Protocol#VarInt_and_VarLong) (as per Minecraft's protocol specification) identifying the message's id, followed by the data displayed in the tables below.
+Every message is prefixed with a series of bytes representing a [VarInt](https://minecraft.wiki/w/Java_Edition_protocol/Packets#VarInt_and_VarLong) (as per Minecraft's protocol specification) identifying the message's id, followed by the data displayed in the tables below.
 | Index | Type    | Details                                                     |
 | ----- | ------- | ----------------------------------------------------------- |
 | 0     | VarInt  | The message's id (see protocol documentation below)         |
